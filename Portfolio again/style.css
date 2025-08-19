@@ -1,0 +1,130 @@
+
+html {
+  scroll-behavior: smooth;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: rgb(51, 51, 51);
+  background: rgb(255, 255, 255);
+  line-height: 1.6;
+}
+
+
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  width: fit-content;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 10px 25px;
+  border: 2px solid rgb(155, 150, 255);
+  border-radius: 40px;
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(5px);
+  margin: 20px auto; 
+  z-index: 100;
+}
+
+
+.logo img {
+  display: block;
+  border-radius: 50%;
+  margin-right: 15px;
+}
+
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+  margin: 0;
+  padding: 0;
+}
+
+
+.nav-links a {
+  text-decoration: none;
+  font-weight: 500;
+  color: rgb(51, 51, 51);
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: rgb(108, 99, 255);
+}
+
+
+
+.hero {
+  position: relative;
+  height: 100vh;
+  background: none;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 40px;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url('StockCake-Blossoming Pixel Dawn_1755629899.jpg');
+  background-size: cover;
+  background-position: center;
+  filter: blur(4px);
+  z-index: 0;
+}
+
+.hero > * {
+  position: relative;
+  z-index: 1;
+}
+
+
+
+.hero h2 {
+  color: rgb(119, 119, 119);
+}
+
+.hero h1 {
+  font-weight: bold;
+  margin: 10px 0;
+  color: rgb(119, 119, 119)
+}
+
+.hero h1 span {
+  color: rgb(51, 51, 51);
+}
+
+
+.btn {
+  display: inline-block;
+  padding: 12px 25px;
+  background: rgba(181, 177, 255, 0.925);
+  color: white;
+  border-radius: 25px;
+  text-decoration: none;
+  transition: background 0.3s ease;
+}
+
+.btn:hover {
+  background: rgb(159, 152, 255);
+  transform: translate(-2px, -2px);
+  box-shadow: darkgray;
+}
+
+
